@@ -3,7 +3,18 @@
 Base image releases (`vX.Y.Z` tags; README, "Versions"). Earlier releases are in the GitHub
 release notes.
 
-## Unreleased (1.5.0)
+## 1.6.0
+
+Card controls, for boards with keys (the Slowboard 470). Contracts 3 to 6 keep working unchanged.
+
+- **Kit.** `slowapp_kit.controls`: `Card(..., controls=Controls(...))` writes a card's controls
+  (slowboard `docs/CONTROLS.md`), and the keep-clear areas say where the board draws over a card:
+  the strip and the QR corner. The key hints are the app's own (`KEY_Y`).
+- **Manifest.** The `controls` grant (`controls = true`), in the SDK's schema.
+
+Built and pushed by hand, as 1.5.0 was (Actions is off).
+
+## 1.5.0
 
 Contract 6: the sync/render split and per-job secrets (the secrets track's S2, S3 and S5 halves in
 this repo). Contracts 3 to 5 keep working unchanged.
